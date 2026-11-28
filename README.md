@@ -1,6 +1,6 @@
 # TacticalTurn (SPT 4.1 BepInEx Plugin)
 
-Source code for **TacticalTurn**, a lightweight client-side BepInEx plugin for **Single Player Tarkov (SPT 4.1)** that implements an additive, `SmoothStep`-eased 180-degree tactical turn.
+Source code for **TacticalTurn**, a lightweight client-side BepInEx plugin for **Single Player Tarkov (SPT 4.1.*)** that implements an additive, `SmoothStep`-eased 180-degree tactical turn.
 
 ## How It Works
 - **Rotation Injection:** Modifies `Player.MovementContext.Rotation.x` incrementally via a coroutine over the configured `TurnDuration`, allowing native mouse input to remain additive during the turn.
@@ -16,7 +16,7 @@ To compile from source, you need the **.NET SDK** (targeting `netstandard2.1`) a
 ## Building from Source
 1. Clone the repository:
    ```bash
-   git clone https://github.com
+   git clone https://github.com/Meowc4t/TacticalTurn.git
    cd TacticalTurn
    ```
 2. If your SPT 4.1 installation is not located at `C:\Games\SPT-4.1\`, update the `<HintPath>` and `<PostBuild>` paths in `TacticalTurn.csproj`.
