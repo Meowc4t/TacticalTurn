@@ -34,5 +34,6 @@ All settings are bound via BepInEx `ConfigEntry` in `Plugin.cs` and editable in-
 - **Restrictions:** `Allow While Sprinting` (`true`), `Cancel Sprint on Turn` (`false`), `Allow While Aiming (ADS)` (`false`)
 
 ## License & Disclosure
+- **License:** Licensed under the [Apache License 2.0](LICENSE).
 - **Author:** Meowcat
 - **AI Assistance Disclosure:** This project was developed with AI assistance for C# scripting, Unity/EFT API integration, and documentation.
